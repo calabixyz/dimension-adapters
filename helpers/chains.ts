@@ -455,4 +455,5 @@ export enum CHAIN {
   NEWTON = "new",
   GNOLAND = "gnoland",
   LAYERZERO_ZERO = "zero", // LayerZero's Zero chain (ATLAS and EVM zones), not ZERO ("zero_network")
+  CALABI = "calabi"
 }
